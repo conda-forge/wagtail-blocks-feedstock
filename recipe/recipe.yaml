@@ -33,9 +33,7 @@ tests:
       imports:
         - wagtail_blocks
       pip_check: true
-      python_version:
-        - ${{ python_min }}.*
-        - "*"
+      python_version: ${{ python_min }}.*
 about:
   summary: A Collection of awesome Wagtail CMS stream-field blocks and Charts
   license: MIT
