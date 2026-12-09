@@ -30,10 +30,12 @@ requirements:
 
 tests:
   - python:
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
       imports:
-        - wagtail_blocks
-      pip_check: true
-      python_version: ${{ python_min }}.*
+      - wagtail_blocks
+
 about:
   summary: A Collection of awesome Wagtail CMS stream-field blocks and Charts
   license: MIT
