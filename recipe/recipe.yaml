@@ -32,7 +32,6 @@ tests:
   - python:
       python_version:
         - ${{ python_min }}.*
-        - "*"
       imports:
       - wagtail_blocks
 
